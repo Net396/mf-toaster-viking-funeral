@@ -1,12 +1,17 @@
 """The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast.
 
 One line, at most 160 characters, written to entry.txt.
-Drafted for this contest, then reviewed and rewritten with a second
-model's feedback before this final version was kept.
+First-person toaster voice, with a specific grudge.
 """
 import os
 
-TEXT = "I didn't burn your sourdough; I gave it a Viking funeral because you jammed it in frozen on setting 6 and haven't emptied my crumb tray since 2019."
+# Viking funeral beat cremated: same joke, more vivid, and the
+# crumb tray untouched since 2019 is the petty detail.
+TEXT = (
+    "I didn't burn your sourdough; I gave it a Viking funeral "
+    "because you jammed it in frozen on setting 6 and haven't "
+    "emptied my crumb tray since 2019."
+)
 
 
 def main():
