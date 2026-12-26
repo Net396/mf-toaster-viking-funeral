@@ -8,6 +8,7 @@ import os
 # Viking funeral beat cremated: same joke, more vivid, and the
 # crumb tray untouched since 2019 is the petty detail that
 # makes this one specific toaster with a specific grudge.
+# No quotation marks around the line, per the brief.
 TEXT = (
     "I didn't burn your sourdough; I gave it a Viking funeral "
     "because you jammed it in frozen on setting 6 and haven't "
